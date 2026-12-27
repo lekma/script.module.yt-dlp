@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="script.module.yt-dlp"
        name="yt-dlp"
-       version="2026.12.12-1"
+       version="2026.12.12-2"
        provider-name="yt-dlp contributors">
 
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
-        <import addon="script.module.certifi" version="2023.5.7" />
+        <import addon="script.module.certifi" version="2026.11.20" />
     </requires>
 
     <extension point="xbmc.python.module" library="lib" />
